@@ -10,3 +10,9 @@ console.log("Este es nuestro titulo despues", t.textContent);
 const ps = document.getElementsByTagName("p");
 
 console.log("Estos son nuestros parrafos", ps);
+
+
+const numeros=[2,5,8,10,3];
+const duplicados = numeros.map(numero => numero * 2);
+console.log(duplicados);
+
