@@ -12,3 +12,9 @@ console.log(pares);
 const numerosEjercicio3 = [10, 20, 30, 40, 50];
 const total = numerosEjercicio3.reduce((acumulador, numero) => acumulador + numero, 0);
 console.log(total);
+
+// EJERCICIO 4: NOMBRES EN MAYUSCULAS
+const nombres = ["Ana", "Pedro", "Lucia", "Marcos"];
+const nombresMayusculas = nombres.map(nombre => nombre.toUpperCase());
+console.log(nombresMayusculas);
+
