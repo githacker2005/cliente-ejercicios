@@ -7,3 +7,8 @@ console.log(duplicados);
 const numerosEjercicio2 = [1, 4, 7, 8, 12, 15, 20];
 const pares = numerosEjercicio2.filter(num => num % 2 === 0);
 console.log(pares);
+
+// EJERCICIO 3: SUMAR TODOS LOS NUMEROS
+const numerosEjercicio3 = [10, 20, 30, 40, 50];
+const total = numerosEjercicio3.reduce((acumulador, numero) => acumulador + numero, 0);
+console.log(total);
